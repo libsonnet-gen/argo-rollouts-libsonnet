@@ -1,0 +1,10 @@
+{
+  "description": "argo-rollouts jsonnet library",
+  "groups": "argoproj.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/argoproj/argo-rollouts",
+    "crdPath": "manifests/crds",
+    "versionLimit": 4
+  }
+}
